@@ -1,0 +1,37 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Encabezado */
+header {
+    background-color: #007BFF;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Sección de contenido */
+.contenido {
+    padding: 20px;
+    background-color: SpringGreen;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Estilos para listas */
+ul {
+    list-style-type: square;
+    color: #333;
+}
+
+/* Pie de página */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
